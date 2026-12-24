@@ -143,7 +143,3 @@ BCA Student | Aspiring AI & Machine Learning Engineer
 - GitHub: [@asmipandey18](https://github.com/asmipandey18)
 
 ---
-
-⭐ If you find this repository useful, feel free to explore the notebooks and give it a star!
-
-**Learning by doing, one notebook at a time.**
