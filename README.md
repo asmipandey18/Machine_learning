@@ -138,10 +138,6 @@ New concepts, implementations, and experiments will be added as I continue learn
 
 ---
 
-## 👩‍💻 Author
-
-**Asmi Pandey**
-
 BCA Student | Aspiring AI & Machine Learning Engineer
 
 - GitHub: [@asmipandey18](https://github.com/asmipandey18)
